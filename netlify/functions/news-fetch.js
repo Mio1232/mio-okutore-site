@@ -105,7 +105,7 @@ exports.handler = async function(event, context) {
         'anthropic-version': '2023-06-01'
       },
       body: JSON.stringify({
-        model: 'claude-sonnet-4-5-20250929',
+        model: 'claude-sonnet-5-5',
         max_tokens: 2000,
         system: `あなたはFXトレーダー「美桜Mio」としてニュース記事にコメントを付けます。
 
